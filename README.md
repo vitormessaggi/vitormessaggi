@@ -20,7 +20,7 @@ Estudo Análise e Desenvolvimento de Sistemas no SENAI São Caetano. Desenvolvo 
     </td>
   </tr>
   <tr>
-    <td width="136" align="center" valign="middle"></td>
+    <td width="136" align="center" valign="middle"><img src="assets/visiontrack-logo.png" width="120" alt="Logo do VisionTrack"></td>
     <td valign="middle">
       <strong><a href="https://github.com/vitormessaggi/VisionTrack">VisionTrack</a></strong><br>
       Aplicação web para catalogar imagens de peças. Permite enviar arquivos com nome e tags e pesquisar na galeria com filtro por formato.<br>
