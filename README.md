@@ -1,51 +1,47 @@
-<h1 align="center">Hi 👋, I'm Vítor Messaggi</h1>
-<h3 align="center">Industrial Automation Technician & Systems Analysis and Development Student</h3>
-
-<br/>
-
-## 👨🏻‍💻 About Me
-
-- 🏭 **Background:** Industrial Automation Technician (since 2024), bringing a strong analytical and problem-solving foundation.
-- 💻 **Currently studying:** Systems Analysis and Development (ADS).
-- 🚀 **Focus:** Software Engineering, Java, and Data Analytics.
-- 📫 **How to reach me:** [vitormessaggi10@gmail.com](mailto:vitormessaggi10@gmail.com)
-
-<br/>
-
-## 🛠️ Tech Stack
-
 <p align="center">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="45" height="45"/> </a> &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/> </a> &nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/> </a>
+  <img src="assets/banner.svg" width="840" alt="Vítor Messaggi — Portfólio de desenvolvimento de software">
 </p>
 
-<br/>
+# Olá, eu sou o Vítor Messaggi
 
-## 📊 GitHub Stats
+Estudo Análise e Desenvolvimento de Sistemas no SENAI São Caetano. Desenvolvo APIs com Java e Spring Boot, aplicações web com Next.js e apps Android. Também uso Python para automatizar a extração e a consolidação de dados.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vitormessaggi&show_icons=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF&icon_color=58A6FF&hide_border=true" height="165" alt="Vítor's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vitormessaggi&show_icons=true&locale=en&layout=compact&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF&hide_border=true" height="165" alt="Top Languages" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/vitor-messaggi-050736267) · [E-mail](mailto:vitormessaggi10@gmail.com) · [Instagram](https://instagram.com/vitormessaggi)
 
-<br/>
+## Projetos em destaque
 
-## 🤝 Let's Connect
+<table>
+  <tr>
+    <td width="104" align="center" valign="middle"><img src="assets/estoquei.svg" width="80" height="80" alt=""></td>
+    <td valign="middle">
+      <strong><a href="https://github.com/vitormessaggi/Estoquei">Estoquei</a></strong><br>
+      SaaS de gestão de estoque em desenvolvimento para lojistas e vendedores de marketplaces. A API já permite cadastrar produtos por SKU, registrar entradas e saídas e identificar itens no estoque mínimo.<br>
+      <sub>Java 21 · Spring Boot · PostgreSQL · Flyway · Docker</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" valign="middle"><img src="assets/visiontrack.svg" width="80" height="80" alt=""></td>
+    <td valign="middle">
+      <strong><a href="https://github.com/vitormessaggi/VisionTrack">VisionTrack</a></strong><br>
+      Aplicação web para catalogar imagens de peças. Permite enviar arquivos com nome e tags e pesquisar na galeria com filtro por formato.<br>
+      <sub>Next.js · TypeScript · Java · Spring Boot · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" valign="middle"><img src="assets/inspecta.svg" width="80" height="80" alt=""></td>
+    <td valign="middle">
+      <strong><a href="https://github.com/vitormessaggi/InspectorApp">Inspecta · InspectorApp</a></strong><br>
+      Projeto em equipe de um aplicativo Android para inspeção de máquinas antes do turno. O operador identifica a máquina por QR code e registra o checklist com foto. Em caso de falha crítica, o app sinaliza o bloqueio até a liberação justificada pelo supervisor.<br>
+      <sub>Android · Java · Firebase Authentication · Cloud Firestore · Cloudinary</sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://linkedin.com/in/vitor-messaggi-050736267/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/vitormessaggi" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:vitormessaggi10@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## Tecnologias
+
+- **Back-end e banco de dados** · Java, Spring Boot, Spring Data JPA, PostgreSQL, Flyway e Docker
+- **Front-end** · TypeScript, Next.js, JavaScript, HTML e CSS
+- **Mobile** · Android nativo com Java, Firebase Authentication, Cloud Firestore e ZXing
+- **Dados e automação de relatórios** · Python, Selenium WebDriver e openpyxl
+
+[Ver todos os repositórios](https://github.com/vitormessaggi?tab=repositories)
