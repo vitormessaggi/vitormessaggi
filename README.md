@@ -12,7 +12,7 @@ Estudo Análise e Desenvolvimento de Sistemas no SENAI São Caetano. Desenvolvo 
 
 <table>
   <tr>
-    <td width="104" align="center" valign="middle"><img src="assets/estoquei.svg" width="80" height="80" alt=""></td>
+    <td width="136" align="center" valign="middle"><img src="https://raw.githubusercontent.com/vitormessaggi/Estoquei/Main/Documents/Logo%20Estoquei.jpg" width="120" alt="Logo do Estoquei"></td>
     <td valign="middle">
       <strong><a href="https://github.com/vitormessaggi/Estoquei">Estoquei</a></strong><br>
       SaaS de gestão de estoque em desenvolvimento para lojistas e vendedores de marketplaces. A API já permite cadastrar produtos por SKU, registrar entradas e saídas e identificar itens no estoque mínimo.<br>
@@ -20,7 +20,7 @@ Estudo Análise e Desenvolvimento de Sistemas no SENAI São Caetano. Desenvolvo 
     </td>
   </tr>
   <tr>
-    <td width="104" align="center" valign="middle"><img src="assets/visiontrack.svg" width="80" height="80" alt=""></td>
+    <td width="136" align="center" valign="middle"></td>
     <td valign="middle">
       <strong><a href="https://github.com/vitormessaggi/VisionTrack">VisionTrack</a></strong><br>
       Aplicação web para catalogar imagens de peças. Permite enviar arquivos com nome e tags e pesquisar na galeria com filtro por formato.<br>
@@ -28,7 +28,7 @@ Estudo Análise e Desenvolvimento de Sistemas no SENAI São Caetano. Desenvolvo 
     </td>
   </tr>
   <tr>
-    <td width="104" align="center" valign="middle"><img src="assets/inspecta.svg" width="80" height="80" alt=""></td>
+    <td width="136" align="center" valign="middle"><img src="https://raw.githubusercontent.com/vitormessaggi/InspectorApp/main/1.Documents/Logo.jpg" width="120" alt="Logo do InspectorApp"></td>
     <td valign="middle">
       <strong><a href="https://github.com/vitormessaggi/InspectorApp">Inspecta · InspectorApp</a></strong><br>
       Projeto em equipe de um aplicativo Android para inspeção de máquinas antes do turno. O operador identifica a máquina por QR code e registra o checklist com foto. Em caso de falha crítica, o app sinaliza o bloqueio até a liberação justificada pelo supervisor.<br>
